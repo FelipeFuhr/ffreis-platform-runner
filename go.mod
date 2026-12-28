@@ -4,12 +4,14 @@ go 1.26.0
 
 // scan-fix(govulncheck:GO-2026-6218,GO-2026-6090,GO-2026-6088,GO-2026-5972,GO-2026-5026,
 // GO-2026-6617,GO-2026-6613,GO-2026-6612,GO-2026-6611,GO-2026-6610,GO-2026-6608,
-// GO-2026-6607,GO-2026-6605,GO-2026-6603):
+// GO-2026-6607,GO-2026-6605,GO-2026-6603,GO-2026-7052,GO-2026-7051,GO-2026-7049,
+// GO-2026-6859,GO-2026-6809):
 // bump toolchain to pick up stdlib CVE fixes (net/url, crypto/tls, encoding/xml,
-// encoding/asn1, net/http, net/textproto). go1.26.9 supersedes the prior
-// go1.25.13 bump -- it carries that fix set forward plus 9 further reachable
-// net/http|net/textproto|crypto/tls CVEs that go1.25.13 alone did not cover.
-toolchain go1.26.9
+// encoding/asn1, net/http, net/textproto, crypto/x509). go1.26.9 superseded the
+// prior go1.25.13 bump; go1.26.12 carries that fix set forward plus 5 further
+// reachable stdlib CVEs (including crypto/x509 GO-2026-6809) that go1.26.9
+// alone did not cover.
+toolchain go1.26.12
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.41.7
